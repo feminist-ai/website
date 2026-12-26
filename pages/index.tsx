@@ -47,7 +47,7 @@ const Index: NextPage<{ kits: PageData[]; events: PageData[] }> = (props) => {
                     <p className={classes.meta}>What is this all about?</p>
                 </div>
                 <p className={classes.about}>
-                    We aim to create a <strong>safe</strong>,{' '}
+                    We aim to create a <strong>safe(r)</strong>,{' '}
                     <strong>
                         <Icon name="heart" size={26} /> inclusive
                     </strong>{' '}
